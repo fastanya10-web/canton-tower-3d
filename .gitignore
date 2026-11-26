@@ -1,0 +1,13 @@
+# 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 临时文件
+*.tmp
+*.log
+node_modules/
+
+# 设计稿中间产物（本机生成脚本，含本地路径，不发布）
+design/*.pyc
+design/*.py
